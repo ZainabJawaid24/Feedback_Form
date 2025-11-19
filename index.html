@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeedBack Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>FeedBack Form</h1>
+        <form id="feedbackform">
+            <label for="name"><b>Name:</b></label>
+            <input type="text" id="name" placeholder="Your Name" required>
+            <br><br>
+
+            <label for="fName">Father Name:</label>
+            <input type="text" id="name" placeholder="Your father name" required>
+            <br><br>
+
+            <label for="gender">Gender:</label>
+            <input type="radio" id="gender" name="gender">Female
+            <input type="radio" id="gender" name="gender">Male
+            <br><br>
+
+            <label for="date">Date:</label>
+            <input type="datetime-local" id="date">
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <br><br>
+
+            <label for="rating">Rating:</label>
+            <select id="rating" required>
+                <option value="" disabled selected>Rate your experience</option>
+                <option value="1">Poor</option>
+                <option value="2">Fair</option>
+                <option value="3">Good</option>
+                <option value="4">Excellent</option>
+                <option value="5">Welldone</option>
+            </select>
+            <br><br>
+
+            <textarea id="message" placeholder="Your feedback" required></textarea>
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
